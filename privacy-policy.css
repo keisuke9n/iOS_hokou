@@ -1,0 +1,132 @@
+/* Privacy Policy Styles for Metamorph - Hokou */
+:root {
+  --bg: #0b0c10;
+  --card: #121419;
+  --text: #e6e8ee;
+  --muted: #9aa3b2;
+  --accent: #4f8cff;
+  --border: rgba(255,255,255,0.08);
+  --success: #38c682;
+  --warning: #f7b955;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(180deg, #0b0c10 0%, #0e1117 100%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 80px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+header.hero {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px 16px;
+  margin: 8px 0 24px;
+}
+
+.toc a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--border);
+}
+.toc a:hover { color: var(--text); }
+
+section {
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+}
+section:first-of-type { border-top: 0; }
+
+h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+ul { padding-left: 18px; margin: 8px 0; }
+li { margin: 4px 0; }
+
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.note { color: var(--muted); font-size: 13px; }
+
+.footer {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.contact a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
+.contact a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 720px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+
+.highlight {
+  background: linear-gradient(90deg, rgba(79,140,255,0.15), rgba(168,85,247,0.12));
+  border: 1px solid var(--border);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.ok { color: var(--success); }
+.warn { color: var(--warning); }
+
